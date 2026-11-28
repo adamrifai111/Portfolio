@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adam Rifai — Data Analyst &amp; CS Tutor</title>
+
+  <!-- Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            bordeaux: {
+              50: '#FDF2F5',
+              100: '#FCE6EC',
+              200: '#F7CCD8',
+              300: '#EEA1B7',
+              400: '#DF6D8E',
+              600: '#8E1D3F',
+              700: '#6B1630',
+              800: '#521024',
+              900: '#4E1023',
+              950: '#2A0812',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #18181B;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background-color: #6B1630;
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="bg-[#FAFAFA] text-zinc-900 font-sans">
+
+  <!-- =========================================================
+       1. MINIMAL FLOATING NAVBAR
+  ========================================================== -->
+  <header class="fixed top-4 inset-x-0 z-40 px-4">
+    <div class="max-w-4xl mx-auto bg-white/85 backdrop-blur-md border border-zinc-200/80 shadow-xs rounded-full px-5 h-13 py-2.5 flex items-center justify-between">
+      <a href="#top" class="font-bold text-base tracking-tight text-zinc-950">
+        Adam Rifai<span class="text-bordeaux-700">.</span>
+      </a>
+
+      <nav class="hidden sm:flex items-center gap-7 text-sm font-medium text-zinc-600">
+        <a href="#work" class="hover:text-bordeaux-700 transition-colors">Work</a>
+        <a href="#about" class="hover:text-bordeaux-700 transition-colors">About</a>
+        <a href="#contact" class="hover:text-bordeaux-700 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a
+          href="https://drive.google.com/file/d/1kQ6y8r9c2SNI1zGrHdM_tOyP-qPLgFMu/view?usp=drive_link"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-4 py-1.5 rounded-full bg-bordeaux-700 hover:bg-bordeaux-800 text-white text-xs font-semibold transition-colors"
+        >
+          View CV
+        </a>
+
+        <!-- Compact Mobile Nav Links -->
+        <div class="flex sm:hidden items-center gap-3 text-xs font-medium text-zinc-600 ml-1">
+          <a href="#work" class="hover:text-bordeaux-700">Work</a>
+          <a href="#about" class="hover:text-bordeaux-700">About</a>
+          <a href="#contact" class="hover:text-bordeaux-700">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         2. CLEAN EDITORIAL HERO
+    ========================================================== -->
+    <section class="pt-32 pb-20 sm:pt-40 sm:pb-28 px-4 sm:px-6">
+      <div class="max-w-4xl mx-auto">
+        <!-- Eyebrow Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-bordeaux-50 border border-bordeaux-200/80 text-xs font-medium text-bordeaux-800 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-bordeaux-700"></span>
+          <span>Tripoli, Lebanon &middot; Open to Opportunities</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-zinc-950 leading-[1.08]">
+          Data Analyst &amp; <span class="text-bordeaux-700">Computer Science Tutor.</span>
+        </h1>
+
+        <!-- Crisp 2-Line Summary -->
+        <p class="mt-6 text-base sm:text-xl text-zinc-600 leading-relaxed max-w-2xl">
+          Senior CS student at Beirut Arab University (<span class="font-mono text-sm sm:text-base text-bordeaux-700 font-semibold">3.99 CGPA</span>) turning raw data into Power BI dashboards and teaching core computer science.
+        </p>
+
+        <!-- Primary & Secondary Actions -->
+        <div class="mt-9 flex flex-wrap items-center gap-4">
+          <a
+            href="#contact"
+            class="px-6 py-3 rounded-full bg-bordeaux-700 hover:bg-bordeaux-800 text-white text-sm font-semibold transition-colors shadow-xs"
+          >
+            Get in Touch
+          </a>
+
+          <div class="flex flex-wrap items-center gap-4 text-sm font-medium text-zinc-600 pl-1">
+            <a
+              href="https://github.com/adamrifai111"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 hover:text-bordeaux-700 transition-colors"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>GitHub</span>
+            </a>
+
+            <span class="text-zinc-300">&middot;</span>
+
+            <a
+              href="https://drive.google.com/file/d/1kQ6y8r9c2SNI1zGrHdM_tOyP-qPLgFMu/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hover:text-bordeaux-700 transition-colors"
+            >
+              View CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SELECTED PROJECTS SECTION
+    ========================================================== -->
+    <section id="work" class="py-20 sm:py-24 px-4 sm:px-6 border-t border-zinc-200/70">
+      <div class="max-w-5xl mx-auto">
+        <div class="mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-bordeaux-700 font-semibold">Selected Work</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-950">Projects</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+          <!-- CARD 1: Featured Real Project — SuperStore Sales Dashboard -->
+          <article class="rounded-3xl bg-white border border-zinc-200/90 overflow-hidden flex flex-col justify-between hover:-translate-y-1 hover:shadow-lg hover:border-bordeaux-300 transition-all duration-300">
+            <div>
+              <!-- Actual Power BI Dashboard Screenshot Viewer with Page 1 / Page 2 Toggle -->
+              <div class="bg-zinc-100 border-b border-zinc-200/80 p-3">
+                <div class="flex items-center justify-between gap-2 mb-2.5 px-1">
+                  <span class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-bordeaux-50 border border-bordeaux-200 text-bordeaux-800 font-semibold">
+                    Power BI Report
+                  </span>
+
+                  <!-- Page 1 / Page 2 Toggle -->
+                  <div class="inline-flex p-0.5 rounded-lg bg-zinc-200/90 text-[11px] font-mono">
+                    <button
+                      id="ss-btn-overview"
+                      type="button"
+                      onclick="toggleSuperstoreView('overview')"
+                      class="px-2.5 py-0.5 rounded-md bg-bordeaux-700 text-white font-semibold transition-colors cursor-pointer"
+                    >
+                      Page 1
+                    </button>
+                    <button
+                      id="ss-btn-breakdown"
+                      type="button"
+                      onclick="toggleSuperstoreView('breakdown')"
+                      class="px-2.5 py-0.5 rounded-md text-zinc-700 hover:text-zinc-950 transition-colors cursor-pointer"
+                    >
+                      Page 2
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Screenshot Frame (Click to Enlarge) -->
+                <div
+                  onclick="openImageLightbox()"
+                  title="Click to enlarge dashboard"
+                  class="group relative rounded-xl overflow-hidden bg-white border border-zinc-200/90 shadow-2xs cursor-zoom-in aspect-video flex items-center justify-center"
+                >
+                  <img
+                    id="ss-img-overview"
+                    src="portfolio1_2.png"
+                    onerror="this.onerror=null;this.src='https://placehold.co/1200x675/6B1630/FFFFFF?text=SuperStore+Sales+Dashboard+-+Page+1';"
+                    alt="SuperStore Sales Data Analysis Power BI Dashboard - Page 1 Overview"
+                    class="w-full h-full object-contain bg-white transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+                  <img
+                    id="ss-img-breakdown"
+                    src="portfolio3_2.png"
+                    onerror="this.onerror=null;this.src='https://placehold.co/1200x675/6B1630/FFFFFF?text=SuperStore+Sales+Dashboard+-+Page+2';"
+                    alt="SuperStore Sales Data Analysis Power BI Dashboard - Page 2 Breakdown"
+                    class="hidden w-full h-full object-contain bg-white transition-transform duration-300 group-hover:scale-[1.02]"
+                  />
+
+                  <!-- Subtle Expand Pill on Hover -->
+                  <span class="absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-zinc-950/80 text-white font-mono text-[10px] opacity-90 group-hover:opacity-100 transition-opacity">
+                    Click to zoom &#x2922;
+                  </span>
+                </div>
+              </div>
+
+              <!-- Card Body -->
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-zinc-950">SuperStore Sales Dashboard</h3>
+                <p class="mt-2 text-sm text-zinc-600 leading-relaxed">
+                  Interactive 2-page Power BI report analyzing multi-year sales ($2.3M), profit ($286.4K), regional performance, and product rankings.
+                </p>
+
+                <div class="mt-4 flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-700 font-mono text-[11px]">Power BI</span>
+                  <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-700 font-mono text-[11px]">Data Modeling</span>
+                  <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-700 font-mono text-[11px]">DAX</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-6 py-4 border-t border-zinc-100 flex items-center justify-between gap-2">
+              <a
+                href="https://github.com/adamrifai111/PowerBI-Project-SuperStore-Dashboard"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-xs font-semibold text-bordeaux-700 hover:text-bordeaux-800 transition-colors"
+              >
+                <span>View on GitHub</span>
+                <span>&nearr;</span>
+              </a>
+
+              <button
+                type="button"
+                onclick="openImageLightbox()"
+                class="text-xs font-mono text-zinc-500 hover:text-bordeaux-700 transition-colors cursor-pointer"
+              >
+                Full Screen
+              </button>
+            </div>
+          </article>
+
+          <!-- CARD 2: Placeholder Slot 02 -->
+          <article class="rounded-3xl bg-white border border-dashed border-zinc-300 overflow-hidden flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-bordeaux-300 transition-all duration-300">
+            <div>
+              <div class="h-36 bg-zinc-100/80 p-5 flex flex-col justify-between border-b border-zinc-200/70">
+                <span class="self-start font-mono text-[10px] uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white text-zinc-500 border border-zinc-200">
+                  Slot 02
+                </span>
+                <div class="flex items-center gap-2 font-mono text-xs text-zinc-400">
+                  <span class="w-2 h-2 rounded-full bg-bordeaux-400"></span>
+                  <span>Python &middot; EDA &middot; SQL</span>
+                </div>
+              </div>
+
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-zinc-950">Upcoming Analytics / Python Project</h3>
+                <p class="mt-2 text-sm text-zinc-500 leading-relaxed">
+                  Reserved showcase slot for a Python exploratory data analysis or automated reporting repository.
+                </p>
+              </div>
+            </div>
+
+            <div class="px-6 py-4 border-t border-zinc-100">
+              <a
+                href="https://github.com/adamrifai111"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-zinc-500 hover:text-bordeaux-700 transition-colors"
+              >
+                <span>GitHub Repo &middot; Coming Soon</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- CARD 3: Placeholder Slot 03 -->
+          <article class="rounded-3xl bg-white border border-dashed border-zinc-300 overflow-hidden flex flex-col justify-between hover:-translate-y-1 hover:shadow-md hover:border-bordeaux-300 transition-all duration-300">
+            <div>
+              <div class="h-36 bg-zinc-100/80 p-5 flex flex-col justify-between border-b border-zinc-200/70">
+                <span class="self-start font-mono text-[10px] uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white text-zinc-500 border border-zinc-200">
+                  Slot 03
+                </span>
+                <div class="flex items-center gap-2 font-mono text-xs text-zinc-400">
+                  <span class="w-2 h-2 rounded-full bg-bordeaux-400"></span>
+                  <span>Java &middot; Databases &middot; Web</span>
+                </div>
+              </div>
+
+              <div class="p-6">
+                <h3 class="text-lg font-bold text-zinc-950">Upcoming Software / Web Project</h3>
+                <p class="mt-2 text-sm text-zinc-500 leading-relaxed">
+                  Reserved showcase slot for a software engineering, database systems, or web development repository.
+                </p>
+              </div>
+            </div>
+
+            <div class="px-6 py-4 border-t border-zinc-100">
+              <a
+                href="https://github.com/adamrifai111"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-zinc-500 hover:text-bordeaux-700 transition-colors"
+              >
+                <span>GitHub Repo &middot; Coming Soon</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SUMMARIZED EXPERIENCE & SKILLS
+    ========================================================== -->
+    <section id="about" class="py-20 sm:py-24 px-4 sm:px-6 border-t border-zinc-200/70">
+      <div class="max-w-5xl mx-auto">
+        <div class="mb-12">
+          <p class="font-mono text-xs uppercase tracking-widest text-bordeaux-700 font-semibold">Background</p>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-zinc-950">About &amp; Core Focus</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+          <!-- Left Column: Experience & Education (7 cols) -->
+          <div class="lg:col-span-7 space-y-6">
+            <h3 class="text-xs font-mono uppercase tracking-wider text-zinc-400 font-semibold">Experience &amp; Education</h3>
+
+            <div class="space-y-5 border-l-2 border-bordeaux-200 pl-5">
+              <div>
+                <p class="text-sm sm:text-base text-zinc-900">
+                  <strong class="font-bold">eSchool Officer &amp; STEM Teacher</strong> &mdash; Tayba School <span class="font-mono text-xs text-bordeaux-700">(2024&ndash;Present)</span>
+                </p>
+                <p class="text-xs sm:text-sm text-zinc-600 mt-0.5">Platform ops &amp; Grades 1&ndash;5 coding/robotics.</p>
+              </div>
+
+              <div>
+                <p class="text-sm sm:text-base text-zinc-900">
+                  <strong class="font-bold">Data Analyst Intern</strong> &mdash; Khwarizme <span class="font-mono text-xs text-bordeaux-700">(2026)</span>
+                </p>
+                <p class="text-xs sm:text-sm text-zinc-600 mt-0.5">Power BI dashboards, Python/Excel pipelines &amp; KoboToolbox.</p>
+              </div>
+
+              <div>
+                <p class="text-sm sm:text-base text-zinc-900">
+                  <strong class="font-bold">CS Peer Tutor</strong> &mdash; Self-Employed <span class="font-mono text-xs text-bordeaux-700">(2025&ndash;2026)</span>
+                </p>
+                <p class="text-xs sm:text-sm text-zinc-600 mt-0.5">1-on-1 &amp; group tutoring in Data Structures, Databases &amp; Discrete Math.</p>
+              </div>
+
+              <div>
+                <p class="text-sm sm:text-base text-zinc-900">
+                  <strong class="font-bold">B.S. in Computer Science</strong> &mdash; Beirut Arab University <span class="font-mono text-xs text-bordeaux-700">(2024&ndash;2027)</span>
+                </p>
+                <p class="text-xs sm:text-sm text-zinc-600 mt-0.5">3.99/4.00 CGPA, 1st &amp; 3rd Dean&rsquo;s Honor List ranks.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Core Focus (5 cols) -->
+          <div class="lg:col-span-5 space-y-7">
+            <h3 class="text-xs font-mono uppercase tracking-wider text-zinc-400 font-semibold">Core Focus</h3>
+
+            <div class="p-6 rounded-2xl bg-white border border-zinc-200/80 space-y-6">
+              <div>
+                <p class="text-xs font-mono uppercase tracking-wider text-bordeaux-700 font-semibold mb-3">Data &amp; BI</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full bg-bordeaux-50 text-bordeaux-900 text-xs font-medium">Power BI</span>
+                  <span class="px-3 py-1.5 rounded-full bg-bordeaux-50 text-bordeaux-900 text-xs font-medium">Tableau</span>
+                  <span class="px-3 py-1.5 rounded-full bg-bordeaux-50 text-bordeaux-900 text-xs font-medium">SQL</span>
+                  <span class="px-3 py-1.5 rounded-full bg-bordeaux-50 text-bordeaux-900 text-xs font-medium">Python</span>
+                  <span class="px-3 py-1.5 rounded-full bg-bordeaux-50 text-bordeaux-900 text-xs font-medium">Microsoft Excel</span>
+                  <span class="px-3 py-1.5 rounded-full bg-bordeaux-50 text-bordeaux-900 text-xs font-medium">KoboToolbox</span>
+                </div>
+              </div>
+
+              <div class="pt-5 border-t border-zinc-100">
+                <p class="text-xs font-mono uppercase tracking-wider text-bordeaux-700 font-semibold mb-3">CS &amp; Teaching</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-full bg-zinc-100 text-zinc-800 text-xs font-medium">Java</span>
+                  <span class="px-3 py-1.5 rounded-full bg-zinc-100 text-zinc-800 text-xs font-medium">Data Structures</span>
+                  <span class="px-3 py-1.5 rounded-full bg-zinc-100 text-zinc-800 text-xs font-medium">OOP</span>
+                  <span class="px-3 py-1.5 rounded-full bg-zinc-100 text-zinc-800 text-xs font-medium">Databases</span>
+                  <span class="px-3 py-1.5 rounded-full bg-zinc-100 text-zinc-800 text-xs font-medium">Scratch</span>
+                  <span class="px-3 py-1.5 rounded-full bg-zinc-100 text-zinc-800 text-xs font-medium">Arduino</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SIMPLE CONTACT & TUTORING SECTION
+    ========================================================== -->
+    <section id="contact" class="py-16 sm:py-24 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto rounded-3xl bg-bordeaux-900 text-white p-7 sm:p-12 shadow-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left Side: Direct Info (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+            <div>
+              <p class="font-mono text-xs uppercase tracking-widest text-bordeaux-300 font-semibold">Contact</p>
+              <h2 class="mt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug">
+                Let&rsquo;s get in touch.
+              </h2>
+              <p class="mt-3 text-sm text-bordeaux-200 leading-relaxed">
+                Reach out for data analytics opportunities, Power BI projects, or computer science tutoring.
+              </p>
+            </div>
+
+            <div class="space-y-3 text-sm">
+              <div>
+                <p class="font-mono text-[11px] text-bordeaux-300">EMAIL</p>
+                <a href="mailto:adamalrifaiedu@gmail.com" class="font-medium text-white hover:text-bordeaux-200 transition-colors">
+                  adamalrifaiedu@gmail.com
+                </a>
+              </div>
+
+              <div>
+                <p class="font-mono text-[11px] text-bordeaux-300">PHONE</p>
+                <a href="tel:+96103826831" class="font-medium text-white hover:text-bordeaux-200 transition-colors">
+                  +961 03 826 831
+                </a>
+              </div>
+
+              <div>
+                <p class="font-mono text-[11px] text-bordeaux-300">LOCATION</p>
+                <p class="font-medium text-white">Tripoli, Lebanon</p>
+              </div>
+
+              <div class="pt-3 flex items-center gap-4 text-xs font-mono text-bordeaux-200">
+                <a href="https://www.linkedin.com/in/adamalrifai" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                  LinkedIn &nearr;
+                </a>
+                <span>&middot;</span>
+                <a href="https://github.com/adamrifai111" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                  GitHub &nearr;
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side: Clean Unified Contact Form (7 cols) -->
+          <div class="lg:col-span-7 bg-white text-zinc-900 rounded-2xl p-6 sm:p-7">
+            <form onsubmit="handleContactSubmit(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contact-name" class="block text-xs font-semibold text-zinc-700 mb-1">Name</label>
+                  <input
+                    id="contact-name"
+                    type="text"
+                    required
+                    placeholder="Your name"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAFAFA] border border-zinc-300 text-sm focus:bg-white focus:outline-none focus:border-bordeaux-700"
+                  />
+                </div>
+                <div>
+                  <label for="contact-email" class="block text-xs font-semibold text-zinc-700 mb-1">Email</label>
+                  <input
+                    id="contact-email"
+                    type="email"
+                    required
+                    placeholder="you@example.com"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAFAFA] border border-zinc-300 text-sm focus:bg-white focus:outline-none focus:border-bordeaux-700"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-msg" class="block text-xs font-semibold text-zinc-700 mb-1">Message</label>
+                <textarea
+                  id="contact-msg"
+                  rows="4"
+                  required
+                  placeholder="Write your message here..."
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-[#FAFAFA] border border-zinc-300 text-sm focus:bg-white focus:outline-none focus:border-bordeaux-700 resize-y"
+                ></textarea>
+              </div>
+
+              <!-- Instant Confirmation State -->
+              <div id="contact-confirmation" class="hidden p-3.5 rounded-xl bg-bordeaux-50 border border-bordeaux-200 text-xs text-bordeaux-950 flex flex-wrap items-center justify-between gap-2">
+                <span id="contact-confirm-text" class="font-medium"></span>
+                <a
+                  id="contact-mailto"
+                  href="mailto:adamalrifaiedu@gmail.com"
+                  class="px-3 py-1.5 rounded-lg bg-bordeaux-700 text-white font-semibold hover:bg-bordeaux-800 transition-colors"
+                >
+                  Open Email App &nearr;
+                </a>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full py-3 px-5 rounded-full bg-bordeaux-700 hover:bg-bordeaux-800 text-white text-sm font-semibold transition-colors cursor-pointer"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="py-8 px-4 text-center text-xs text-zinc-500">
+    <p>&copy; <span id="year">2026</span> Adam Rifai &middot; Tripoli, Lebanon</p>
+  </footer>
+
+  <!-- =========================================================
+       DASHBOARD LIGHTBOX MODAL (FULL-SCREEN SCREENSHOT VIEWER)
+  ========================================================== -->
+  <div
+    id="image-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    class="hidden fixed inset-0 z-50 bg-zinc-950/85 backdrop-blur-xs p-3 sm:p-6 flex items-center justify-center"
+  >
+    <div class="max-w-5xl w-full bg-white rounded-2xl shadow-2xl overflow-hidden border border-zinc-200">
+      <div class="px-4 sm:px-6 py-3 bg-[#FAFAFA] border-b border-zinc-200 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span id="lightbox-title" class="text-xs sm:text-sm font-bold text-zinc-900">SuperStore Sales Dashboard</span>
+          <div class="inline-flex p-0.5 rounded-lg bg-zinc-200/90 text-xs font-mono">
+            <button
+              id="lb-btn-overview"
+              type="button"
+              onclick="toggleSuperstoreView('overview')"
+              class="px-2.5 py-1 rounded-md bg-bordeaux-700 text-white font-semibold transition-colors cursor-pointer"
+            >
+              Page 1
+            </button>
+            <button
+              id="lb-btn-breakdown"
+              type="button"
+              onclick="toggleSuperstoreView('breakdown')"
+              class="px-2.5 py-1 rounded-md text-zinc-700 hover:text-zinc-950 transition-colors cursor-pointer"
+            >
+              Page 2
+            </button>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          onclick="closeImageLightbox()"
+          class="px-3.5 py-1.5 rounded-full bg-white border border-zinc-300 text-zinc-700 text-xs font-semibold hover:bg-zinc-100 transition-colors cursor-pointer"
+        >
+          Close
+        </button>
+      </div>
+
+      <div class="bg-zinc-100 p-3 sm:p-5 flex items-center justify-center max-h-[82vh] overflow-auto">
+        <img
+          id="lb-img-overview"
+          src="portfolio1_2.png"
+          onerror="this.onerror=null;this.src='https://placehold.co/1200x675/6B1630/FFFFFF?text=SuperStore+Sales+Dashboard+-+Page+1';"
+          alt="SuperStore Sales Data Analysis Power BI Dashboard - Page 1 Full View"
+          class="w-full h-auto max-h-[75vh] object-contain rounded-lg shadow-sm bg-white"
+        />
+        <img
+          id="lb-img-breakdown"
+          src="portfolio3_2.png"
+          onerror="this.onerror=null;this.src='https://placehold.co/1200x675/6B1630/FFFFFF?text=SuperStore+Sales+Dashboard+-+Page+2';"
+          alt="SuperStore Sales Data Analysis Power BI Dashboard - Page 2 Full View"
+          class="hidden w-full h-auto max-h-[75vh] object-contain rounded-lg shadow-sm bg-white"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MINIMAL INTERACTIVE SCRIPT
+  ========================================================== -->
+  <script>
+    // SuperStore Dashboard Page 1 / Page 2 Toggle (Card + Lightbox synced)
+    function toggleSuperstoreView(view) {
+      const btnOverview = document.getElementById('ss-btn-overview');
+      const btnBreakdown = document.getElementById('ss-btn-breakdown');
+      const imgOverview = document.getElementById('ss-img-overview');
+      const imgBreakdown = document.getElementById('ss-img-breakdown');
+
+      const lbBtnOverview = document.getElementById('lb-btn-overview');
+      const lbBtnBreakdown = document.getElementById('lb-btn-breakdown');
+      const lbImgOverview = document.getElementById('lb-img-overview');
+      const lbImgBreakdown = document.getElementById('lb-img-breakdown');
+
+      if (view === 'breakdown') {
+        btnBreakdown.className = 'px-2.5 py-0.5 rounded-md bg-bordeaux-700 text-white font-semibold transition-colors cursor-pointer';
+        btnOverview.className = 'px-2.5 py-0.5 rounded-md text-zinc-700 hover:text-zinc-950 transition-colors cursor-pointer';
+        imgOverview.classList.add('hidden');
+        imgBreakdown.classList.remove('hidden');
+
+        lbBtnBreakdown.className = 'px-2.5 py-1 rounded-md bg-bordeaux-700 text-white font-semibold transition-colors cursor-pointer';
+        lbBtnOverview.className = 'px-2.5 py-1 rounded-md text-zinc-700 hover:text-zinc-950 transition-colors cursor-pointer';
+        lbImgOverview.classList.add('hidden');
+        lbImgBreakdown.classList.remove('hidden');
+      } else {
+        btnOverview.className = 'px-2.5 py-0.5 rounded-md bg-bordeaux-700 text-white font-semibold transition-colors cursor-pointer';
+        btnBreakdown.className = 'px-2.5 py-0.5 rounded-md text-zinc-700 hover:text-zinc-950 transition-colors cursor-pointer';
+        imgBreakdown.classList.add('hidden');
+        imgOverview.classList.remove('hidden');
+
+        lbBtnOverview.className = 'px-2.5 py-1 rounded-md bg-bordeaux-700 text-white font-semibold transition-colors cursor-pointer';
+        lbBtnBreakdown.className = 'px-2.5 py-1 rounded-md text-zinc-700 hover:text-zinc-950 transition-colors cursor-pointer';
+        lbImgBreakdown.classList.add('hidden');
+        lbImgOverview.classList.remove('hidden');
+      }
+    }
+
+    // Dashboard Lightbox Controls
+    function openImageLightbox() {
+      document.getElementById('image-lightbox').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeImageLightbox() {
+      document.getElementById('image-lightbox').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('image-lightbox').addEventListener('click', function (e) {
+      if (e.target === this) closeImageLightbox();
+    });
+
+    // Contact Form Instant Confirmation
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('contact-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
+      const msg = document.getElementById('contact-msg').value.trim();
+
+      const subject = `Portfolio Inquiry — ${name}`;
+      const body = `Hi Adam,\n\nName: ${name}\nEmail: ${email}\n\n${msg}`;
+      const mailto = `mailto:adamalrifaiedu@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+      document.getElementById('contact-confirm-text').textContent = `Ready to send "${subject}".`;
+      document.getElementById('contact-mailto').setAttribute('href', mailto);
+      document.getElementById('contact-confirmation').classList.remove('hidden');
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeImageLightbox();
+      }
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
